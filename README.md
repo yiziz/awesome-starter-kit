@@ -1,4 +1,5 @@
 
+
 # Awesome Starter Kit
 
 A collection of awesome Boilerplates and Starter Kits across the web.
@@ -55,7 +56,7 @@ A collection of awesome Boilerplates and Starter Kits across the web.
  | HTML, HTML5                                      | https://github.com/h5bp/html5-boilerplate                                   |
  | Ionic, Ionic2                                    | https://github.com/marcoturi/ionic2-boilerplate                             |
  | jQuery                                           | https://github.com/jquery-boilerplate/jquery-boilerplate                    |
- | Lavarel, Vue.js                                  | https://github.com/codecasts/spa-starter-kit                                |
+ | Laravel, Vue.js                                  | https://github.com/codecasts/spa-starter-kit                                |
  | Magento, Bootstrap                               | https://github.com/webcomm/magento-boilerplate                              |
  | Marionette                                       | https://github.com/BoilerplateMVC/Marionette-Require-Boilerplate            |
  | MBrace                                           | https://github.com/mbraceproject/MBrace.StarterKit                          |
@@ -120,4 +121,3 @@ Your contributions and suggestions are heartily♡ welcome. (✿◠‿◠)
 # License
 
 [![CC0](http://i.creativecommons.org/p/zero/1.0/88x31.png)](http://creativecommons.org/publicdomain/zero/1.0/)
-
