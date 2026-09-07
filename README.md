@@ -69,6 +69,7 @@ A collection of awesome Boilerplates and Starter Kits across the web.
  | MJML                                             | https://github.com/epayet/mjml-starter-kit                                  |
  | Node.js, MongoDB, Hackathon                      | https://github.com/sahat/hackathon-starter                                  |
  | Node.js, Express, React                          | https://github.com/Xantier/nerd-stack                                       |
+ | React, Hono, Vite, Electron, Expo                 | https://github.com/BetterTyped/hype-stack                                   |
  | NW.js                                            | https://github.com/szwacz/nw-boilerplate                                    | includes tasks for native installers (NSIS for Win, DMG for OSX) |
  | Phalcon                                          | https://github.com/redound/phalcon-rest-boilerplate                         |
  | Polymer                                          | https://github.com/PolymerElements/polymer-starter-kit                      |
